@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hey there 👋
 
-<!--
-**ssstryder/ssstryder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Tiago, a software developer based in Portugal.
 
-Here are some ideas to get you started:
+My background is in Python, with a specialization in AI development. I like understanding how things work under the hood, from hardware to code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently interning at Bold Robotics.
+
+---
+
+### Tools & Tech
+
+- Python
+- FastAPI, SQLAlchemy
+- PostgreSQL
+- AWS (EC2)
+- AI / Machine Learning
+
+---
+
+### A Bit About Me
+
+- 🎮 Former competitive FPS player
+- 🧠 Big interest in AI and how it's changing the way we build things
+- ⚡ I learn fast and I'm always open to new tech
+- 🚀 Currently focused on starting my career as a developer
+
