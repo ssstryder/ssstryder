@@ -4,8 +4,6 @@ I'm Tiago, a software developer based in Portugal.
 
 My background is in Python, with a specialization in AI development. I like understanding how things work under the hood, from hardware to code.
 
-I'm currently interning at Bold Robotics.
-
 ---
 
 ### Tools & Tech
